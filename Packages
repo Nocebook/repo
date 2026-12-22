@@ -1,3 +1,19 @@
+Package: com.charlieleung.liquidify
+Name: 88液态玻璃插件 1.3.8
+Version: 1.3.8+repair.test3
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Maintainer: 一刀
+Author: 一刀
+Depends: mobilesubstrate (>= 0.9.5000)
+Description: 液态玻璃
+Filename: debs/com.charlieleung.liquidify_1.3.8+repair.test3_iphoneos-arm64e.deb
+Size: 16795214
+Installed-Size: 41273
+MD5sum: 88a4d279b0b804cb5e33051bcd2d90fc
+SHA1: d6379ecddbc4c98ba0d425f78ce2ef2717ed7396
+SHA256: ea2cdbc67073db32369399b432ef1aedf4761a4e50caabf4b25f881438ff69ed
+
 Package: com.axs.liquidglass
 Name: 完美液态玻璃
 Version: 5.2.1-5
