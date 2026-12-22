@@ -13,21 +13,3 @@ Installed-Size: 41273
 MD5sum: 88a4d279b0b804cb5e33051bcd2d90fc
 SHA1: d6379ecddbc4c98ba0d425f78ce2ef2717ed7396
 SHA256: ea2cdbc67073db32369399b432ef1aedf4761a4e50caabf4b25f881438ff69ed
-
-Package: com.axs.liquidglass
-Name: 完美液态玻璃
-Version: 5.2.1-5
-Architecture: iphoneos-arm64
-Section: Axs-Tweaks
-Maintainer: Axs
-Author: Axs
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Description: 把系统毛玻璃重做成液态玻璃质感，支持控制中心、Dock、文件夹、通知与小组件；小组件按 30~50MB 内存预算分级，默认零图层描边，避免地图类组件被系统杀掉后空白。适配 roothide 隐藏根越狱。
-Filename: debs/com.axs.liquidglass_5.2.1-5_iphoneos-arm64.deb
-Size: 25188
-Installed-Size: 188
-MD5sum: c9fdbfebb1ea28a05b9d9b14adaf6986
-SHA1: 300b8418322055a74f7b5e4499e0414826143699
-SHA256: 439f6fcb71fa2cc5ac09d9ba4c652057c62c2a47a713df223bee652bf71f601d
-Icon: https://axs66.github.io/pro/icon/liquidglass.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/liquidglass/js.json
